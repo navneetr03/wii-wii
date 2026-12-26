@@ -1,10 +1,10 @@
 {
   "minimum_macos" : "15.0",
-  "notes" : "Wii Wii can now update itself. When there’s a new version, your pets will tell you.",
+  "notes" : "Fixes the panel, which showed “undefined” instead of your pets.",
   "released" : "2026-12-26",
-  "sha256" : "136db4da7689340f56256fc679b2e3a7bc3738a16c0773ad718c8775d4ac05c5",
-  "signature" : "QYrCRt72jrR7QUt0W5nU/2RsMDjaOznffqDMbITSiQu+N4RMqubAOZ3nRIfASg0JSBk4uPvxe5x2YrFGHMY4DA==",
-  "size" : 87774932,
-  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.4.0/Wii-Wii-1.4.0.pkg",
-  "version" : "1.4.0"
+  "sha256" : "6a04c83ac4c4b9f3018d9c851fe7a31be31aa973fc210bdbb1a14fcd560d4997",
+  "signature" : "guk4Yoqdsyw3Vtk3alGo3tWBZjAB6/VWgan2sIhrWoGX2fGt1KU1CBtDMzhLOPkZeiGfpL+PL9hgvxWG64S/DA==",
+  "size" : 87778728,
+  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.4.1/Wii-Wii-1.4.1.pkg",
+  "version" : "1.4.1"
 }
