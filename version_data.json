@@ -1,0 +1,10 @@
+{
+  "minimum_macos" : "15.0",
+  "notes" : "This week and Skip now shrink when you hover, like the other buttons.",
+  "released" : "2026-12-26",
+  "sha256" : "27b1fae54aa957c8433467e03b11c3d8548c06921b4b5cd0a2b7978623d3787a",
+  "signature" : "lAWDJiLeK/lrulaehCEHzlxqB1WkwiTnQAkv06qgYj7JkQKwFatlrU9KyuqTJP+F9pf0RjAhkcyqEs7IKE3pAQ==",
+  "size" : 87732000,
+  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.3.2/Wii-Wii-1.3.2.pkg",
+  "version" : "1.3.2"
+}
