@@ -1,10 +1,10 @@
 {
   "minimum_macos" : "15.0",
-  "notes" : "Fixes the panel, which showed “undefined” instead of your pets.",
-  "released" : "2026-12-26",
-  "sha256" : "6a04c83ac4c4b9f3018d9c851fe7a31be31aa973fc210bdbb1a14fcd560d4997",
-  "signature" : "guk4Yoqdsyw3Vtk3alGo3tWBZjAB6/VWgan2sIhrWoGX2fGt1KU1CBtDMzhLOPkZeiGfpL+PL9hgvxWG64S/DA==",
-  "size" : 87778728,
-  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.4.1/Wii-Wii-1.4.1.pkg",
-  "version" : "1.4.1"
+  "notes" : "Write to us from Settings, tick off every finished chat again, and rounder menus.",
+  "released" : "2026-12-27",
+  "sha256" : "e1030d0c9e2a3750c112b55704f7233630658d1b03d2efc005d61c10299b3a2a",
+  "signature" : "wXWBkmX57/dXSCsc0N9IXGws14k3IWfkOo6/0JqNyvDQbJifgNKasGhhmZyz3yb3Onk+xwSQrul212J4U1+xBA==",
+  "size" : 87810392,
+  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.5.0/Wii-Wii-1.5.0.pkg",
+  "version" : "1.5.0"
 }
