@@ -1,10 +1,10 @@
 {
   "minimum_macos" : "15.0",
-  "notes" : "Write to us from Settings, tick off every finished chat again, and rounder menus.",
+  "notes" : "Using more than one AI app? Each pet now wears a small logo, so you can tell whose chat it is.",
   "released" : "2026-12-27",
-  "sha256" : "e1030d0c9e2a3750c112b55704f7233630658d1b03d2efc005d61c10299b3a2a",
-  "signature" : "wXWBkmX57/dXSCsc0N9IXGws14k3IWfkOo6/0JqNyvDQbJifgNKasGhhmZyz3yb3Onk+xwSQrul212J4U1+xBA==",
-  "size" : 87810392,
-  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.5.0/Wii-Wii-1.5.0.pkg",
-  "version" : "1.5.0"
+  "sha256" : "2d799b340f68b80f3ab970330428574101dfd133a7052edbb80b50fd42d110f6",
+  "signature" : "xwuTrqXtnbdy3XqI0jgUmq9VO/XJrlJQ0i940wDlC/VKcjgSx+UpC0Zch3TO8wGPQscIt/22fU3UCPWDLNrVCg==",
+  "size" : 87868894,
+  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.6.0/Wii-Wii-1.6.0.pkg",
+  "version" : "1.6.0"
 }
