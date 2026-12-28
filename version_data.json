@@ -1,10 +1,10 @@
 {
   "minimum_macos" : "15.0",
-  "notes" : "Using more than one AI app? Each pet now wears a small logo, so you can tell whose chat it is.",
-  "released" : "2026-12-27",
-  "sha256" : "2d799b340f68b80f3ab970330428574101dfd133a7052edbb80b50fd42d110f6",
-  "signature" : "xwuTrqXtnbdy3XqI0jgUmq9VO/XJrlJQ0i940wDlC/VKcjgSx+UpC0Zch3TO8wGPQscIt/22fU3UCPWDLNrVCg==",
-  "size" : 87868894,
-  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.6.0/Wii-Wii-1.6.0.pkg",
-  "version" : "1.6.0"
+  "notes" : "Yes and No now show up for longer requests too, with the whole command on show.",
+  "released" : "2026-12-28",
+  "sha256" : "3d910e87d4da6e8f4011b72b53212b04d74e0485da29661321cd21c692b45c51",
+  "signature" : "M19ctOD8rGjzWiNLH3Xe1U8qlxeWCjAgZlBXmiMc8ad2qu5/zjwuXA9qOlkCQCKqKPd3tV+K13wA7Fr470pjBg==",
+  "size" : 87868980,
+  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.6.1/Wii-Wii-1.6.1.pkg",
+  "version" : "1.6.1"
 }
