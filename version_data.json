@@ -1,10 +1,10 @@
 {
   "minimum_macos" : "15.0",
-  "notes" : "Yes and No now show up for longer requests too, with the whole command on show.",
+  "notes" : "Faster and smoother: sounds play the moment you hover or click, and hovering has a new, softer sound.",
   "released" : "2026-12-28",
-  "sha256" : "3d910e87d4da6e8f4011b72b53212b04d74e0485da29661321cd21c692b45c51",
-  "signature" : "M19ctOD8rGjzWiNLH3Xe1U8qlxeWCjAgZlBXmiMc8ad2qu5/zjwuXA9qOlkCQCKqKPd3tV+K13wA7Fr470pjBg==",
-  "size" : 87868980,
-  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.6.1/Wii-Wii-1.6.1.pkg",
-  "version" : "1.6.1"
+  "sha256" : "294a4f4052ca50230cd9c0fb70f1f3cf8d8de864ccc0e6754dad9c9b657e73f3",
+  "signature" : "t2p/KWz0Gg6LPanYQVU3fk9YOPu3v6dORl7IX8zO7eN/bd4HVSQWcWZxdDcdzauLowT0IWlyZT/o/9sxiUaqAg==",
+  "size" : 87910121,
+  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.6.2/Wii-Wii-1.6.2.pkg",
+  "version" : "1.6.2"
 }
