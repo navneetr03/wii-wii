@@ -1,10 +1,10 @@
 {
   "minimum_macos" : "15.0",
-  "notes" : "Faster and smoother: sounds play the moment you hover or click, and hovering has a new, softer sound.",
+  "notes" : "Fixes a crash that could make your pets disappear while your Mac went to sleep. If the app ever crashes, it now reopens itself.",
   "released" : "2026-12-28",
-  "sha256" : "294a4f4052ca50230cd9c0fb70f1f3cf8d8de864ccc0e6754dad9c9b657e73f3",
-  "signature" : "t2p/KWz0Gg6LPanYQVU3fk9YOPu3v6dORl7IX8zO7eN/bd4HVSQWcWZxdDcdzauLowT0IWlyZT/o/9sxiUaqAg==",
-  "size" : 87910121,
-  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.6.2/Wii-Wii-1.6.2.pkg",
-  "version" : "1.6.2"
+  "sha256" : "c17c302e59bfcc5ffd03a35d40e45b402052f8d2aea2a13d6311d68e566faac4",
+  "signature" : "6vf333mhAHkK5cadmuZI6A4np9nU1/lM+LpzKzJtdHG0xGayzFgWmRhvlkhcL2Xm5Tmc7eQydb0+eh2Buy/fAQ==",
+  "size" : 87914544,
+  "url" : "https://github.com/navneetr03/wii-wii/releases/download/v1.6.3/Wii-Wii-1.6.3.pkg",
+  "version" : "1.6.3"
 }
